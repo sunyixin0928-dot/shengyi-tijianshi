@@ -1,5 +1,15 @@
 # AI获客体检站项目方案
 
+## 当前线上地址
+
+第一版 GitHub Pages 网址：
+
+> https://sunyixin0928-dot.github.io/shengyi-tijianshi/
+
+GitHub 仓库：
+
+> https://github.com/sunyixin0928-dot/shengyi-tijianshi
+
 ## 1. 项目名称
 
 暂定名称：**生意体检室**
