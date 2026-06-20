@@ -1,0 +1,6 @@
+window.SITE_CONFIG = {
+  FORM_PROVIDER: "",
+  FORM_URL: "",
+  CONTACT_WECHAT: "",
+  CONTACT_EMAIL: "",
+};
